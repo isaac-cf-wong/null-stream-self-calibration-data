@@ -1,0 +1,20 @@
+[project]
+name = "null-stream-self-calibration-data"
+version = "1.0.0"
+description = "Scripts that download the data products of the null-stream calibration paper and produce its figures."
+readme = "README.md"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "bilby==2.6.0",
+    "corner",
+    "jax",
+    "matplotlib",
+    "nullcal==0.4.0",
+    "numpy",
+    "pandas",
+    "scipy",
+    "tqdm",
+]
+
+[tool.uv]
+package = false
