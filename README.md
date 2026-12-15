@@ -1,5 +1,7 @@
 # Data and figures: Bayesian Calibration of Gravitational-Wave Detectors Using Null Streams Without Waveform Assumptions
 
+[![DOI](https://zenodo.org/badge/github/938888536.svg)](https://doi.org/10.5281/zenodo.25243447)
+
 This repository downloads the data products of the paper from Zenodo and produces the paper's
 figures from them.
 
