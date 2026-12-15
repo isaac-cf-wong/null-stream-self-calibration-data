@@ -19,8 +19,7 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parents[1]
 ARCHIVE_NAME = "null-stream-self-calibration-data-products.tar.gz"
 ARCHIVE_SHA256 = "683a428647f68d9b8725f8d0cc0ee092840efd52e33bf11e5ad97d0992517d70"
-# Set to the Zenodo record ID once the record is published.
-ZENODO_RECORD = None
+ZENODO_RECORD = 25238526  # https://doi.org/10.5281/zenodo.25238526
 CHUNK = 1 << 20
 
 
@@ -69,8 +68,6 @@ def main() -> None:
     if args.archive is not None:
         shutil.copyfile(args.archive, archive)
     elif not archive.exists():
-        if ZENODO_RECORD is None:
-            sys.exit("the Zenodo record is not published yet: pass --archive with a local copy")
         download(f"https://zenodo.org/records/{ZENODO_RECORD}/files/{ARCHIVE_NAME}?download=1", archive)
 
     if sha256(archive) != ARCHIVE_SHA256:
