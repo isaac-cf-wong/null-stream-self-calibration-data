@@ -1,0 +1,77 @@
+cff-version: 1.2.0
+message: >-
+  If you use these scripts, please cite the paper and the data products
+  (https://doi.org/10.5281/zenodo.25238526).
+type: software
+title: >-
+  Figure scripts: Bayesian Calibration of Gravitational-Wave Detectors Using
+  Null Streams Without Waveform Assumptions
+abstract: >-
+  Scripts that download the data products of the paper "Bayesian Calibration
+  of Gravitational-Wave Detectors Using Null Streams Without Waveform
+  Assumptions" from Zenodo, verify them against their SHA-256 checksums, and
+  produce the figures of the paper: the calibration constraints from binary
+  black hole injections into the triangular Einstein Telescope, and the
+  relative calibration recovered from core-collapse supernova injections
+  without a waveform template.
+authors:
+  - given-names: Isaac C. F.
+    family-names: Wong
+    affiliation: KU Leuven
+    orcid: https://orcid.org/0000-0003-2166-0027
+  - given-names: Francesco
+    family-names: Cireddu
+    affiliation: KU Leuven
+    orcid: https://orcid.org/0009-0002-7074-4278
+  - given-names: Milan
+    family-names: Wils
+    affiliation: KU Leuven
+    orcid: https://orcid.org/0000-0002-1544-7193
+  - given-names: Tom
+    family-names: Colemont
+    affiliation: KU Leuven
+    orcid: https://orcid.org/0009-0003-4408-5894
+  - given-names: Harsh
+    family-names: Narola
+    affiliation: Utrecht University
+    orcid: https://orcid.org/0000-0001-9161-7919
+  - given-names: Chris
+    family-names: Van Den Broeck
+    affiliation: Utrecht University
+    orcid: https://orcid.org/0000-0001-6800-4006
+  - given-names: Tjonnie G. F.
+    family-names: Li
+    affiliation: KU Leuven
+    orcid: https://orcid.org/0000-0003-4297-7365
+repository-code: https://github.com/isaac-cf-wong/null-stream-self-calibration-data
+license: MIT
+keywords:
+  - gravitational waves
+  - detector calibration
+  - null stream
+  - Einstein Telescope
+  - Bayesian inference
+references:
+  - type: data
+    title: >-
+      Data products: Bayesian Calibration of Gravitational-Wave Detectors
+      Using Null Streams Without Waveform Assumptions
+    doi: 10.5281/zenodo.25238526
+    authors:
+      - given-names: Isaac C. F.
+        family-names: Wong
+      - given-names: Francesco
+        family-names: Cireddu
+      - given-names: Milan
+        family-names: Wils
+      - given-names: Tom
+        family-names: Colemont
+      - given-names: Harsh
+        family-names: Narola
+      - given-names: Chris
+        family-names: Van Den Broeck
+      - given-names: Tjonnie G. F.
+        family-names: Li
+    year: 2026
+    publisher:
+      name: Zenodo
